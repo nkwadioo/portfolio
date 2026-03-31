@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OO Nkwadi — Software Engineer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            body: ['"DM Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            bg: 'var(--color-bg)',
+            surface: 'var(--color-surface)',
+            'surface-raised': 'var(--color-surface-raised)',
+            border: 'var(--color-border)',
+            text: 'var(--color-text)',
+            muted: 'var(--color-muted)',
+            lavender: 'var(--color-accent-lavender)',
+            peach: 'var(--color-accent-peach)',
+            blue: 'var(--color-accent-blue)',
+          },
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="font-body bg-bg text-text transition-colors duration-300">
+
+  <!-- ── NAV ── -->
+  <nav>
+    <div class="container flex items-center justify-between py-4">
+      <a href="#hero" class="editorial-heading text-lg" style="font-size:var(--text-lg);text-decoration:none;color:var(--color-text);">OO<span style="color:var(--color-accent-lavender);">.</span></a>
+      <div class="flex items-center gap-8">
+        <a href="#skills" class="nav-link hidden sm:inline">Skills</a>
+        <a href="#experience" class="nav-link hidden sm:inline">Experience</a>
+        <a href="#projects" class="nav-link hidden sm:inline">Projects</a>
+        <a href="#personal" class="nav-link hidden sm:inline">Personal</a>
+        <a href="#contact" class="nav-link hidden sm:inline">Contact</a>
+        <button id="theme-toggle" aria-label="Toggle theme">☀ / ☾</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <div id="parallax-bg">
+    <div class="hero-blob" style="width:520px;height:520px;background:var(--color-accent-lavender);top:-120px;right:-80px;" id="blob1"></div>
+    <div class="hero-blob" style="width:320px;height:320px;background:var(--color-accent-peach);bottom:0;left:30%;" id="blob2"></div>
+  </div>
+  <section id="hero" class="container" style="padding-top:7rem;padding-bottom:var(--space-24);">
+
+    <div class="hero-text" style="padding-right:var(--space-8);">
+      <p class="section-label reveal" style="margin-bottom:var(--space-4);">Software Engineer · UI Designer</p>
+      <h1 class="hero-name reveal reveal-delay-1">
+        OO<br><span class="accent">Nkwadi</span>
+      </h1>
+      <p class="reveal reveal-delay-2" style="font-size:var(--text-lg);color:var(--color-muted);max-width:520px;margin-top:var(--space-6);margin-bottom:var(--space-8);">
+        8+ years building full-stack products — from government platforms to fintech. Angular specialist. UI thinker. Clean-code advocate.
+      </p>
+      <div class="flex flex-wrap gap-4 reveal reveal-delay-3">
+        <a href="#contact" class="mag-btn mag-btn-primary">Get in touch</a>
+        <a href="#experience" class="mag-btn mag-btn-outline">View work</a>
+      </div>
+    </div>
+
+    <div class="hero-card reveal reveal-delay-2">
+      <div class="clay-card" style="padding:var(--space-8);">
+        <p class="section-label" style="margin-bottom:var(--space-4);">Currently</p>
+        <p class="editorial-heading" style="font-size:var(--text-xl);margin-bottom:var(--space-2);">Momentum Group</p>
+        <p style="color:var(--color-muted);font-size:var(--text-sm);margin-bottom:var(--space-6);">Channel Enablement · July 2022 – Present</p>
+        <div class="pull-quote" style="font-size:var(--text-base);">
+          "Passionate about creating efficient, scalable, and user-friendly software."
+        </div>
+        <div class="flex flex-wrap gap-2" style="margin-top:var(--space-6);">
+          <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-lavender);"></span>Angular</span>
+          <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-peach);"></span>NestJS</span>
+          <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-blue);"></span>NgRx</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section id="skills" style="padding:var(--space-32) 0;background:var(--color-surface);">
+    <div class="container">
+      <p class="section-label reveal" style="margin-bottom:var(--space-4);">// Core Competencies</p>
+      <h2 class="editorial-heading reveal reveal-delay-1" style="font-size:var(--text-2xl);margin-bottom:var(--space-16);">
+        The stack.<br><em style="color:var(--color-accent-lavender);">The craft.</em>
+      </h2>
+
+      <!-- Radial rings row -->
+      <div class="flex flex-wrap justify-center gap-10 reveal reveal-delay-1" style="margin-bottom:var(--space-16);">
+        <!-- ring: Angular -->
+        <div class="ring-wrap flex-col gap-2" style="flex-direction:column;gap:0.5rem;">
+          <div class="ring-wrap">
+            <svg width="90" height="90" viewBox="0 0 90 90">
+              <circle class="ring-bg" cx="45" cy="45" r="38" stroke-width="6"/>
+              <circle class="ring-fill" cx="45" cy="45" r="38" stroke-width="6" stroke="var(--color-accent-lavender)"
+                stroke-dasharray="238.76" stroke-dashoffset="238.76" data-pct="95"/>
+            </svg>
+            <div class="ring-label"><span class="font-mono" style="font-size:var(--text-xs);">95%</span></div>
+          </div>
+          <p style="text-align:center;font-size:var(--text-xs);font-family:'JetBrains Mono',monospace;margin-top:0.5rem;">Angular</p>
+        </div>
+        <!-- ring: NodeJS -->
+        <div style="display:flex;flex-direction:column;align-items:center;">
+          <div class="ring-wrap">
+            <svg width="90" height="90" viewBox="0 0 90 90">
+              <circle class="ring-bg" cx="45" cy="45" r="38" stroke-width="6"/>
+              <circle class="ring-fill" cx="45" cy="45" r="38" stroke-width="6" stroke="var(--color-accent-peach)"
+                stroke-dasharray="238.76" stroke-dashoffset="238.76" data-pct="88"/>
+            </svg>
+            <div class="ring-label"><span style="font-size:var(--text-xs);font-family:'JetBrains Mono',monospace;">88%</span></div>
+          </div>
+          <p style="text-align:center;font-size:var(--text-xs);font-family:'JetBrains Mono',monospace;margin-top:0.5rem;">NodeJS</p>
+        </div>
+        <!-- ring: UI/UX -->
+        <div style="display:flex;flex-direction:column;align-items:center;">
+          <div class="ring-wrap">
+            <svg width="90" height="90" viewBox="0 0 90 90">
+              <circle class="ring-bg" cx="45" cy="45" r="38" stroke-width="6"/>
+              <circle class="ring-fill" cx="45" cy="45" r="38" stroke-width="6" stroke="var(--color-accent-blue)"
+                stroke-dasharray="238.76" stroke-dashoffset="238.76" data-pct="85"/>
+            </svg>
+            <div class="ring-label"><span style="font-size:var(--text-xs);font-family:'JetBrains Mono',monospace;">85%</span></div>
+          </div>
+          <p style="text-align:center;font-size:var(--text-xs);font-family:'JetBrains Mono',monospace;margin-top:0.5rem;">UI/UX</p>
+        </div>
+        <!-- ring: DevOps -->
+        <div style="display:flex;flex-direction:column;align-items:center;">
+          <div class="ring-wrap">
+            <svg width="90" height="90" viewBox="0 0 90 90">
+              <circle class="ring-bg" cx="45" cy="45" r="38" stroke-width="6"/>
+              <circle class="ring-fill" cx="45" cy="45" r="38" stroke-width="6" stroke="var(--color-accent-lavender)"
+                stroke-dasharray="238.76" stroke-dashoffset="238.76" data-pct="75"/>
+            </svg>
+            <div class="ring-label"><span style="font-size:var(--text-xs);font-family:'JetBrains Mono',monospace;">75%</span></div>
+          </div>
+          <p style="text-align:center;font-size:var(--text-xs);font-family:'JetBrains Mono',monospace;margin-top:0.5rem;">DevOps</p>
+        </div>
+        <!-- ring: AI -->
+        <div style="display:flex;flex-direction:column;align-items:center;">
+          <div class="ring-wrap">
+            <svg width="90" height="90" viewBox="0 0 90 90">
+              <circle class="ring-bg" cx="45" cy="45" r="38" stroke-width="6"/>
+              <circle class="ring-fill" cx="45" cy="45" r="38" stroke-width="6" stroke="var(--color-accent-peach)"
+                stroke-dasharray="238.76" stroke-dashoffset="238.76" data-pct="70"/>
+            </svg>
+            <div class="ring-label"><span style="font-size:var(--text-xs);font-family:'JetBrains Mono',monospace;">70%</span></div>
+          </div>
+          <p style="text-align:center;font-size:var(--text-xs);font-family:'JetBrains Mono',monospace;margin-top:0.5rem;">AI/LLMs</p>
+        </div>
+      </div>
+
+      <!-- Bento badges -->
+      <div class="skills-bento reveal reveal-delay-2">
+        <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-lavender);"></span>Angular</span>
+        <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-lavender);"></span>AngularJS</span>
+        <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-peach);"></span>NestJS</span>
+        <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-peach);"></span>NodeJS</span>
+        <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-peach);"></span>Express</span>
+        <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-lavender);"></span>RxJS</span>
+        <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-lavender);"></span>NgRx</span>
+        <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-blue);"></span>SQL</span>
+        <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-blue);"></span>MongoDB</span>
+        <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-blue);"></span>Figma</span>
+        <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-peach);"></span>Docker</span>
+        <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-peach);"></span>Jenkins</span>
+        <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-blue);"></span>Azure</span>
+        <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-blue);"></span>AWS</span>
+        <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-lavender);"></span>Git</span>
+        <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-lavender);"></span>Karma</span>
+        <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-peach);"></span>Ollama</span>
+        <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-blue);"></span>SCSS</span>
+        <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-blue);"></span>Tailwind</span>
+        <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-lavender);"></span>AI/LLMs</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ── -->
+  <section id="experience" style="padding:var(--space-32) 0;">
+    <div class="container">
+      <p class="section-label reveal" style="margin-bottom:var(--space-4);">// Work History</p>
+      <h2 class="editorial-heading reveal reveal-delay-1" style="font-size:var(--text-2xl);margin-bottom:var(--space-24);">
+        8+ years.<br><em style="color:var(--color-accent-peach);">Real impact.</em>
+      </h2>
+
+      <div class="timeline">
+
+        <!-- Momentum -->
+        <div class="timeline-item">
+          <div class="tl-left reveal">
+            <p class="section-label" style="margin-bottom:var(--space-2);">July 2022 – Present</p>
+            <div class="clay-card" style="padding:var(--space-6);text-align:left;">
+              <p style="font-family:'JetBrains Mono',monospace;font-size:var(--text-xs);color:var(--color-muted);margin-bottom:var(--space-2);">Tech Stack</p>
+              <p style="font-size:var(--text-xs);line-height:1.8;color:var(--color-muted);">Angular · NgRx · RxJS · NestJS · NodeJS · MongoDB · SQL · Docker · Jenkins · AWS · Figma · Ollama</p>
+            </div>
+          </div>
+          <div class="tl-dot-col" style="display:flex;justify-content:center;">
+            <div class="tl-dot"></div>
+          </div>
+          <div class="tl-right reveal reveal-delay-1">
+            <div style="display:flex;align-items:center;gap:var(--space-4);margin-bottom:var(--space-2);">
+              <img src="assets/logo-momentum.png" alt="Momentum Group" class="tl-logo" onerror="this.style.display='none'">
+              <p class="editorial-heading" style="font-size:var(--text-xl);">Momentum Group</p>
+            </div>
+            <p style="color:var(--color-accent-lavender);font-size:var(--text-sm);font-family:'JetBrains Mono',monospace;margin-bottom:var(--space-4);">Software Developer · Channel Enablement</p>
+            <p style="color:var(--color-muted);font-size:var(--text-sm);margin-bottom:var(--space-4);">Full-stack development for the Metropolitan sales workforce digital platforms. Frontend excellence, clean architecture, and automation.</p>
+            <ul style="color:var(--color-muted);font-size:var(--text-sm);list-style:none;display:flex;flex-direction:column;gap:0.5rem;">
+              <li>→ Built responsive Angular UIs aligned with design systems</li>
+              <li>→ Managed complex state with RxJS &amp; NgRx</li>
+              <li>→ Contributed to Jenkins CI/CD pipelines &amp; Docker deployments</li>
+              <li>→ Mentored junior developers &amp; led dev-chapter sessions</li>
+              <li>→ Translated requirements into high-fidelity Figma mockups</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- SITA Junior -->
+        <div class="timeline-item">
+          <div class="tl-left reveal">
+            <p class="section-label" style="margin-bottom:var(--space-2);">Mar 2019 – Jun 2022</p>
+            <div class="clay-card" style="padding:var(--space-6);text-align:left;">
+              <p style="font-family:'JetBrains Mono',monospace;font-size:var(--text-xs);color:var(--color-muted);margin-bottom:var(--space-2);">Projects</p>
+              <p style="font-size:var(--text-xs);line-height:2;color:var(--color-muted);">ATTS · Khauleza · FPB · Techno Girl · TVET Colleges · Wellness Blog</p>
+            </div>
+          </div>
+          <div class="tl-dot-col" style="display:flex;justify-content:center;">
+            <div class="tl-dot" style="background:var(--color-accent-peach);box-shadow:0 0 0 2px var(--color-accent-peach);"></div>
+          </div>
+          <div class="tl-right reveal reveal-delay-1">
+            <div style="display:flex;align-items:center;gap:var(--space-4);margin-bottom:var(--space-2);">
+              <img src="assets/logo-sita.png" alt="SITA SOC" class="tl-logo" onerror="this.style.display='none'">
+              <p class="editorial-heading" style="font-size:var(--text-xl);">SITA SOC</p>
+            </div>
+            <p style="color:var(--color-accent-peach);font-size:var(--text-sm);font-family:'JetBrains Mono',monospace;margin-bottom:var(--space-4);">Junior Software Developer</p>
+            <p style="color:var(--color-muted);font-size:var(--text-sm);margin-bottom:var(--space-4);">National-level digital solutions for public sector — SAPS, TVET colleges, Technogirl. Promoted from intern for consistent delivery.</p>
+            <ul style="color:var(--color-muted);font-size:var(--text-sm);list-style:none;display:flex;flex-direction:column;gap:0.5rem;">
+              <li>→ Lead Frontend on Khauleza App &amp; Techno Girl Platform</li>
+              <li>→ Frontend Lead on Wellness Blog System</li>
+              <li>→ Delivered ATTS, FPB, TVET Colleges System</li>
+              <li>→ Advised cross-functional teams on UI/UX scalability</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- SITA Intern -->
+        <div class="timeline-item">
+          <div class="tl-left reveal">
+            <p class="section-label" style="margin-bottom:var(--space-2);">Mar 2018 – Jun 2019</p>
+            <div class="clay-card" style="padding:var(--space-6);text-align:left;">
+              <p style="font-family:'JetBrains Mono',monospace;font-size:var(--text-xs);color:var(--color-muted);margin-bottom:var(--space-2);">Projects</p>
+              <p style="font-size:var(--text-xs);line-height:2;color:var(--color-muted);">DSBD Web App · E-Correction System (SAPS)</p>
+            </div>
+          </div>
+          <div class="tl-dot-col" style="display:flex;justify-content:center;">
+            <div class="tl-dot" style="background:var(--color-accent-blue);box-shadow:0 0 0 2px var(--color-accent-blue);"></div>
+          </div>
+          <div class="tl-right reveal reveal-delay-1">
+            <div style="display:flex;align-items:center;gap:var(--space-4);margin-bottom:var(--space-2);">
+              <img src="assets/logo-sita.png" alt="SITA SOC" class="tl-logo" onerror="this.style.display='none'">
+              <p class="editorial-heading" style="font-size:var(--text-xl);">SITA SOC</p>
+            </div>
+            <p style="color:var(--color-accent-blue);font-size:var(--text-sm);font-family:'JetBrains Mono',monospace;margin-bottom:var(--space-4);">Intern Developer</p>
+            <p style="color:var(--color-muted);font-size:var(--text-sm);">Assisted frontend development with AngularJS &amp; Bootstrap. Collaborated with Java/.NET backend teams. Worked on DSBD (citizen application automation) and E-Correction (inmate enrolment for SAPS) — contributing across biometric, backend, and frontend layers.</p>
+          </div>
+        </div>
+
+        <!-- OPEX -->
+        <div class="timeline-item">
+          <div class="tl-left reveal">
+            <p class="section-label" style="margin-bottom:var(--space-2);">Jul 2016 – Sep 2016</p>
+            <div class="clay-card" style="padding:var(--space-6);text-align:left;">
+              <p style="font-family:'JetBrains Mono',monospace;font-size:var(--text-xs);color:var(--color-muted);margin-bottom:var(--space-2);">Tech Stack</p>
+              <p style="font-size:var(--text-xs);line-height:2;color:var(--color-muted);">PHP · HTML5 · CSS3 · Bootstrap 3</p>
+            </div>
+          </div>
+          <div class="tl-dot-col" style="display:flex;justify-content:center;">
+            <div class="tl-dot" style="background:var(--color-accent-peach);box-shadow:0 0 0 2px var(--color-accent-peach);"></div>
+          </div>
+          <div class="tl-right reveal reveal-delay-1">
+            <div style="display:flex;align-items:center;gap:var(--space-4);margin-bottom:var(--space-2);">
+              <img src="assets/logo-opex.png" alt="OPEX Business Solutions" class="tl-logo" onerror="this.style.display='none'">
+              <p class="editorial-heading" style="font-size:var(--text-xl);">OPEX Business Solutions</p>
+            </div>
+            <p style="color:var(--color-accent-peach);font-size:var(--text-sm);font-family:'JetBrains Mono',monospace;margin-bottom:var(--space-4);">Software Developer · Rustenburg, SA</p>
+            <p style="color:var(--color-muted);font-size:var(--text-sm);margin-bottom:var(--space-4);">Developed a call centre management system for a bus organisation. The system handled multiple user roles, email communication between clients and staff, and an internal chat feature.</p>
+            <ul style="color:var(--color-muted);font-size:var(--text-sm);list-style:none;display:flex;flex-direction:column;gap:0.5rem;">
+              <li>→ Multi-role user access control</li>
+              <li>→ Client-to-system email communication</li>
+              <li>→ Internal staff chat feature</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section id="projects" style="padding:var(--space-32) 0;background:var(--color-surface);">
+    <div class="container">
+      <p class="section-label reveal" style="margin-bottom:var(--space-4);">// Selected Work</p>
+      <h2 class="editorial-heading reveal reveal-delay-1" style="font-size:var(--text-2xl);margin-bottom:var(--space-24);">
+        Projects that<br><em style="color:var(--color-accent-blue);">shipped.</em>
+      </h2>
+
+      <!-- Momentum -->
+      <div class="project-card reveal">
+        <div class="project-img-wrap clay-card" style="border-radius:1.5rem;">
+          <svg width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <rect x="10" y="20" width="60" height="40" rx="8" fill="var(--color-accent-lavender)" opacity="0.4"/>
+            <rect x="20" y="30" width="40" height="6" rx="3" fill="var(--color-accent-lavender)"/>
+            <rect x="20" y="42" width="25" height="4" rx="2" fill="var(--color-muted)" opacity="0.5"/>
+          </svg>
+        </div>
+        <div style="padding:var(--space-8);">
+          <p class="section-label" style="margin-bottom:var(--space-2);">Momentum Group · 2022–Present</p>
+          <h3 class="editorial-heading" style="font-size:var(--text-xl);margin-bottom:var(--space-4);">Channel Enablement Platform</h3>
+          <p style="color:var(--color-muted);font-size:var(--text-sm);margin-bottom:var(--space-6);">Digital platform powering the Metropolitan sales workforce. Full-stack Angular + NestJS application with complex state management, CI/CD pipelines, and AWS deployments.</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-primary);"></span>Angular JS</span>
+            <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-lavender);"></span>Angular 8+</span>
+            <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-peach);"></span>NestJS</span>
+            <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-blue);"></span>ExpressJs</span>
+            <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-red);"></span>Mongodb</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Khauleza -->
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-img-wrap clay-card" style="border-radius:1.5rem;">
+          <svg width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <circle cx="40" cy="40" r="28" fill="var(--color-accent-peach)" opacity="0.35"/>
+            <path d="M28 40 L36 48 L52 32" stroke="var(--color-accent-peach)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div style="padding:var(--space-8);">
+          <p class="section-label" style="margin-bottom:var(--space-2);">SITA · Lead Frontend · Solo Build</p>
+          <h3 class="editorial-heading" style="font-size:var(--text-xl);margin-bottom:var(--space-4);">Khauleza App</h3>
+          <p style="color:var(--color-muted);font-size:var(--text-sm);margin-bottom:var(--space-6);">A solo-built citizen incident reporting web/mobile app integrated with a call-centre API. Citizens could log issues for presidential attention and track their status in real time. Designed and developed every screen end-to-end.</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-lavender);"></span>Angular 6</span>
+            <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-blue);"></span>Bootstrap 4</span>
+            <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-peach);"></span>SCSS</span>
+            <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-peach);"></span>REST API</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Techno Girl -->
+      <div class="project-card reveal">
+        <div class="project-img-wrap clay-card" style="border-radius:1.5rem;">
+          <svg width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <rect x="15" y="15" width="22" height="22" rx="5" fill="var(--color-accent-blue)" opacity="0.4"/>
+            <rect x="43" y="15" width="22" height="22" rx="5" fill="var(--color-accent-lavender)" opacity="0.4"/>
+            <rect x="15" y="43" width="22" height="22" rx="5" fill="var(--color-accent-peach)" opacity="0.4"/>
+            <rect x="43" y="43" width="22" height="22" rx="5" fill="var(--color-accent-blue)" opacity="0.25"/>
+          </svg>
+        </div>
+        <div style="padding:var(--space-8);">
+          <p class="section-label" style="margin-bottom:var(--space-2);">SITA · Lead UI Developer</p>
+          <h3 class="editorial-heading" style="font-size:var(--text-xl);margin-bottom:var(--space-4);">Techno Girl Platform</h3>
+          <p style="color:var(--color-muted);font-size:var(--text-sm);margin-bottom:var(--space-6);">Took the lead role on a government initiative helping female students gain exposure in the ICT world. Designed and built the full frontend experience from scratch.</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-lavender);"></span>Angular 10</span>
+            <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-blue);"></span>Bootstrap 4</span>
+            <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-peach);"></span>NodeJS</span>
+            <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-blue);"></span>MySQL</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- FPB -->
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-img-wrap clay-card" style="border-radius:1.5rem;">
+          <svg width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <rect x="12" y="24" width="56" height="36" rx="6" fill="var(--color-accent-blue)" opacity="0.3"/>
+            <circle cx="40" cy="42" r="10" fill="var(--color-accent-blue)" opacity="0.5"/>
+            <rect x="28" y="28" width="24" height="4" rx="2" fill="var(--color-accent-blue)" opacity="0.6"/>
+          </svg>
+        </div>
+        <div style="padding:var(--space-8);">
+          <p class="section-label" style="margin-bottom:var(--space-2);">SITA · Junior Developer</p>
+          <h3 class="editorial-heading" style="font-size:var(--text-xl);margin-bottom:var(--space-4);">Film Publication Board (FPB)</h3>
+          <p style="color:var(--color-muted);font-size:var(--text-sm);margin-bottom:var(--space-6);">Informative and notification PWA for the FPB — advising the public on media content and serving as a reporting tool. Built both the admin system and the public-facing progressive web app.</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-lavender);"></span>Angular 10</span>
+            <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-peach);"></span>NodeJS</span>
+            <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-blue);"></span>MySQL</span>
+            <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-blue);"></span>PWA</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- TVET Colleges -->
+      <div class="project-card reveal">
+        <div class="project-img-wrap clay-card" style="border-radius:1.5rem;">
+          <svg width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <rect x="20" y="16" width="40" height="48" rx="6" fill="var(--color-accent-lavender)" opacity="0.3"/>
+            <rect x="28" y="26" width="24" height="4" rx="2" fill="var(--color-accent-lavender)" opacity="0.7"/>
+            <rect x="28" y="34" width="18" height="3" rx="1.5" fill="var(--color-muted)" opacity="0.5"/>
+            <rect x="28" y="41" width="20" height="3" rx="1.5" fill="var(--color-muted)" opacity="0.5"/>
+            <rect x="28" y="48" width="14" height="3" rx="1.5" fill="var(--color-muted)" opacity="0.4"/>
+          </svg>
+        </div>
+        <div style="padding:var(--space-8);">
+          <p class="section-label" style="margin-bottom:var(--space-2);">SITA · Junior Developer</p>
+          <h3 class="editorial-heading" style="font-size:var(--text-xl);margin-bottom:var(--space-4);">TVET Colleges System</h3>
+          <p style="color:var(--color-muted);font-size:var(--text-sm);margin-bottom:var(--space-6);">A platform for students, lecturers, and partners to access virtual classrooms, schedule appointments, report faulty equipment, and chat. Built to monitor 4IR equipment and class logs across colleges.</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-lavender);"></span>Angular 12</span>
+            <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-peach);"></span>Ionic</span>
+            <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-blue);"></span>NodeJS</span>
+            <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-blue);"></span>NVFramework</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── PERSONAL PROJECTS ── -->
+  <section id="personal" style="padding:var(--space-32) 0;">
+    <div class="container">
+      <p class="section-label reveal" style="margin-bottom:var(--space-4);">// Side Projects &amp; Experiments</p>
+      <h2 class="editorial-heading reveal reveal-delay-1" style="font-size:var(--text-2xl);margin-bottom:var(--space-8);">
+        Built for<br><em style="color:var(--color-accent-peach);">the love of it.</em>
+      </h2>
+      <p class="reveal reveal-delay-2" style="color:var(--color-muted);font-size:var(--text-sm);margin-bottom:var(--space-16);max-width:560px;">
+        Personal experiments, UI challenges, and design explorations — all living on
+        <a href="https://github.com/nkwadioo/" target="_blank" rel="noopener" style="color:var(--color-accent-lavender);text-decoration:none;">github.com/nkwadioo</a>.
+      </p>
+
+      <div class="personal-grid reveal reveal-delay-2">
+
+        <div class="clay-card personal-card">
+          <p class="section-label" style="margin-bottom:var(--space-3);">Game · In Progress</p>
+          <h4 class="editorial-heading" style="font-size:var(--text-lg);margin-bottom:var(--space-3);">Rock Paper Scissors</h4>
+          <p style="color:var(--color-muted);font-size:var(--text-xs);line-height:1.8;">Classic game with planned feature expansions. An ongoing playground for UI interaction patterns.</p>
+        </div>
+
+        <div class="clay-card personal-card">
+          <p class="section-label" style="margin-bottom:var(--space-3);">CSS Layout · Modern</p>
+          <h4 class="editorial-heading" style="font-size:var(--text-lg);margin-bottom:var(--space-3);">The Box</h4>
+          <p style="color:var(--color-muted);font-size:var(--text-xs);line-height:1.8;">Responsive layout using CSS sub-grids with a fallback for browsers that don't yet support it — only the grid system like Chrome.</p>
+        </div>
+
+        <div class="clay-card personal-card">
+          <p class="section-label" style="margin-bottom:var(--space-3);">UI Design · Responsive</p>
+          <h4 class="editorial-heading" style="font-size:var(--text-lg);margin-bottom:var(--space-3);">Amazing Mountain</h4>
+          <p style="color:var(--color-muted);font-size:var(--text-xs);line-height:1.8;">Responsive design with a striking layout transition across all device screen sizes.</p>
+        </div>
+
+        <div class="clay-card personal-card">
+          <p class="section-label" style="margin-bottom:var(--space-3);">Client Work · Informative</p>
+          <h4 class="editorial-heading" style="font-size:var(--text-lg);margin-bottom:var(--space-3);">Rationale</h4>
+          <p style="color:var(--color-muted);font-size:var(--text-xs);line-height:1.8;">Informative website for a civil services client, targeting people looking for civil work opportunities.</p>
+        </div>
+
+        <div class="clay-card personal-card">
+          <p class="section-label" style="margin-bottom:var(--space-3);">Client Work · Minimal</p>
+          <h4 class="editorial-heading" style="font-size:var(--text-lg);margin-bottom:var(--space-3);">Attorneys Template</h4>
+          <p style="color:var(--color-muted);font-size:var(--text-xs);line-height:1.8;">Minimal informative website for a legal client. Clean, professional, and to the point.</p>
+        </div>
+
+        <div class="clay-card personal-card">
+          <p class="section-label" style="margin-bottom:var(--space-3);">Animation · CSS</p>
+          <h4 class="editorial-heading" style="font-size:var(--text-lg);margin-bottom:var(--space-3);">FA Cup</h4>
+          <p style="color:var(--color-muted);font-size:var(--text-xs);line-height:1.8;">A CSS animation challenge — replicating a football broadcast animation seen while watching a match.</p>
+        </div>
+
+      </div>
+
+      <!-- Frontend Mentor -->
+      <div class="clay-card reveal" style="padding:var(--space-8);margin-top:var(--space-16);">
+        <p class="section-label" style="margin-bottom:var(--space-4);">Frontend Mentor Challenges</p>
+        <div class="flex flex-wrap gap-3">
+          <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-lavender);"></span>Tip Calculator</span>
+          <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-peach);"></span>We Are Creatives</span>
+          <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-blue);"></span>3 Column Preview Card</span>
+          <span class="skill-badge"><span class="skill-dot" style="background:var(--color-accent-lavender);"></span>Stars Preview Card</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── EDUCATION ── -->
+  <section id="education" style="padding:var(--space-32) 0;">
+    <div class="container">
+      <p class="section-label reveal" style="margin-bottom:var(--space-4);">// Education</p>
+      <h2 class="editorial-heading reveal reveal-delay-1" style="font-size:var(--text-2xl);margin-bottom:var(--space-16);">
+        The foundation.
+      </h2>
+      <div class="flex flex-wrap gap-8">
+        <div class="clay-card reveal reveal-delay-1" style="padding:var(--space-8);flex:1;min-width:260px;">
+          <p class="section-label" style="margin-bottom:var(--space-2);">September 2017</p>
+          <p class="editorial-heading" style="font-size:var(--text-lg);margin-bottom:var(--space-2);">Diploma in Software Engineering</p>
+          <p style="color:var(--color-accent-lavender);font-family:'JetBrains Mono',monospace;font-size:var(--text-xs);margin-bottom:var(--space-4);">Tshwane University of Technology</p>
+          <p style="color:var(--color-muted);font-size:var(--text-xs);line-height:1.8;">Business Analysis · Computer Networks · Database Management · OOP · Systems Analysis</p>
+        </div>
+        <div class="clay-card reveal reveal-delay-2" style="padding:var(--space-8);flex:1;min-width:260px;">
+          <p class="section-label" style="margin-bottom:var(--space-2);">December 2010</p>
+          <p class="editorial-heading" style="font-size:var(--text-lg);margin-bottom:var(--space-2);">National Senior Certificate</p>
+          <p style="color:var(--color-accent-peach);font-family:'JetBrains Mono',monospace;font-size:var(--text-xs);margin-bottom:var(--space-4);">Tebogwana Secondary School · Sciences</p>
+          <p style="color:var(--color-muted);font-size:var(--text-xs);line-height:1.8;">Mathematics · Physical Science · Life Sciences · Geography · Setswana · English</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact" style="padding:var(--space-32) 0;background:var(--color-surface);">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:var(--space-16);align-items:center;">
+        <div>
+          <p class="section-label reveal" style="margin-bottom:var(--space-4);">// Let's Talk</p>
+          <h2 class="editorial-heading reveal reveal-delay-1" style="font-size:var(--text-2xl);margin-bottom:var(--space-8);">
+            Open to<br><em style="color:var(--color-accent-lavender);">great work.</em>
+          </h2>
+          <p class="reveal reveal-delay-2" style="color:var(--color-muted);font-size:var(--text-base);max-width:420px;">
+            Whether it's a product challenge, a frontend architecture conversation, or just a good idea — reach out.
+          </p>
+        </div>
+        <div class="clay-card reveal reveal-delay-2" style="padding:var(--space-8);">
+          <div style="display:flex;flex-direction:column;gap:var(--space-6);">
+            <a href="mailto:nkwadioo@gmail.com" style="display:flex;align-items:center;gap:var(--space-4);text-decoration:none;color:var(--color-text);">
+              <span style="width:40px;height:40px;border-radius:50%;background:var(--color-accent-lavender);display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;">✉</span>
+              <div>
+                <p style="font-size:var(--text-xs);color:var(--color-muted);font-family:'JetBrains Mono',monospace;">Email</p>
+                <p style="font-size:var(--text-sm);">nkwadioo@gmail.com</p>
+              </div>
+            </a>
+            <a href="tel:+27731422833" style="display:flex;align-items:center;gap:var(--space-4);text-decoration:none;color:var(--color-text);">
+              <span style="width:40px;height:40px;border-radius:50%;background:var(--color-accent-peach);display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;">☎</span>
+              <div>
+                <p style="font-size:var(--text-xs);color:var(--color-muted);font-family:'JetBrains Mono',monospace;">Phone</p>
+                <p style="font-size:var(--text-sm);">+27 73 142 2833</p>
+              </div>
+            </a>
+            <div style="display:flex;align-items:center;gap:var(--space-4);">
+              <span style="width:40px;height:40px;border-radius:50%;background:var(--color-accent-blue);display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;">📍</span>
+              <div>
+                <p style="font-size:var(--text-xs);color:var(--color-muted);font-family:'JetBrains Mono',monospace;">Location</p>
+                <p style="font-size:var(--text-sm);">South Africa</p>
+              </div>
+            </div>
+          </div>
+          <div style="margin-top:var(--space-8);display:flex;flex-direction:column;gap:var(--space-4);">
+            <a href="mailto:nkwadioo@gmail.com" class="mag-btn mag-btn-primary" style="width:100%;justify-content:center;">Send a message</a>
+            <div style="display:flex;gap:var(--space-4);">
+              <a href="https://github.com/nkwadioo/" target="_blank" rel="noopener" class="mag-btn mag-btn-outline" style="flex:1;justify-content:center;">GitHub</a>
+              <a href="https://www.linkedin.com/in/nkwadioo/" target="_blank" rel="noopener" class="mag-btn mag-btn-outline" style="flex:1;justify-content:center;">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="container flex items-center justify-between flex-wrap gap-4">
+      <p style="font-family:'JetBrains Mono',monospace;font-size:var(--text-xs);">© 2025 OO Nkwadi · Software Engineer</p>
+      <!-- <div style="display:flex;gap:var(--space-6);align-items:center;">
+        <a href="https://github.com/nkwadioo/" target="_blank" rel="noopener" style="font-size:var(--text-xs);color:var(--color-muted);text-decoration:none;font-family:'JetBrains Mono',monospace;">GitHub</a>
+        <a href="https://www.linkedin.com/in/nkwadioo/" target="_blank" rel="noopener" style="font-size:var(--text-xs);color:var(--color-muted);text-decoration:none;font-family:'JetBrains Mono',monospace;">LinkedIn</a>
+      </div> -->
+    </div>
+  </footer>
+
+  <script>
+    // ── Theme Toggle ──
+    const html = document.documentElement;
+    const btn = document.getElementById('theme-toggle');
+    const saved = localStorage.getItem('theme') || 'light';
+    html.className = saved;
+    btn.addEventListener('click', () => {
+      const next = html.classList.contains('dark') ? 'light' : 'dark';
+      html.className = next;
+      localStorage.setItem('theme', next);
+    });
+
+    // ── Scroll Reveal ──
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    reveals.forEach(el => observer.observe(el));
+
+    // ── SVG Progress Rings (animate on viewport entry) ──
+    const rings = document.querySelectorAll('.ring-fill');
+    const ringObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          const el = e.target;
+          const pct = parseFloat(el.dataset.pct) / 100;
+          const circ = parseFloat(el.getAttribute('stroke-dasharray'));
+          el.style.strokeDashoffset = circ * (1 - pct);
+          ringObserver.unobserve(el);
+        }
+      });
+    }, { threshold: 0.3 });
+    rings.forEach(r => ringObserver.observe(r));
+
+    // ── Parallax (blobs only, RAF) ──
+    const blob1 = document.getElementById('blob1');
+    const blob2 = document.getElementById('blob2');
+    let ticking = false;
+    window.addEventListener('scroll', () => {
+      if (!ticking) {
+        requestAnimationFrame(() => {
+          const y = window.scrollY;
+          if (blob1) blob1.style.transform = `translateY(${y * 0.2}px)`;
+          if (blob2) blob2.style.transform = `translateY(${y * 0.15}px)`;
+          ticking = false;
+        });
+        ticking = true;
+      }
+    });
+
+    // ── Cursor Tilt on clay cards ──
+    if (window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+      document.querySelectorAll('.clay-card').forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const cx = rect.left + rect.width / 2;
+          const cy = rect.top + rect.height / 2;
+          const dx = (e.clientX - cx) / (rect.width / 2);
+          const dy = (e.clientY - cy) / (rect.height / 2);
+          card.style.transform = `perspective(800px) rotateY(${dx * 8}deg) rotateX(${-dy * 8}deg) translateY(-4px)`;
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = '';
+        });
+      });
+    }
+
+    // ── Magnetic buttons ──
+    if (window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+      document.querySelectorAll('.mag-btn, .nav-link').forEach(el => {
+        el.addEventListener('mousemove', (e) => {
+          const rect = el.getBoundingClientRect();
+          const cx = rect.left + rect.width / 2;
+          const cy = rect.top + rect.height / 2;
+          const dx = (e.clientX - cx) / (rect.width / 2);
+          const dy = (e.clientY - cy) / (rect.height / 2);
+          el.style.transform = `translate(${dx * 6}px, ${dy * 6}px)`;
+        });
+        el.addEventListener('mouseleave', () => { el.style.transform = ''; });
+      });
+    }
+  </script>
+</body>
+</html>
